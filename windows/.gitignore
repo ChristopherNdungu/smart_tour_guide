@@ -1,0 +1,40 @@
+# Flutter & Dart
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Android
+android/.gradle/
+android/app/build/
+
+# VS Code & IntelliJ
+.vscode/
+.idea/
+*.iml
+
+# Visual Studio user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio build-related files
+x64/
+x86/
+
+# Visual Studio cache files
+*.[Cc]ache
+!*.[Cc]ache/
+
+# API keys / secrets
+.env
+.env.*
